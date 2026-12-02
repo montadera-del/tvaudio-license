@@ -1,1 +1,1 @@
-{"v":1,"issued":1796236853,"flavors":{"tiger":{"free":false},"aosp":{"free":false},"other":{"free":false},"normal":{"free":true}},"devices":{"04:7A:0B:FF:BB:DA":{"exp":"2026-12-07","name":""},"08:61:08:00:42:15":{"exp":"2027-02-17","name":""}},"blocked":"04:7A:0B:FF:BB:DA"}
+{"v":1,"issued":1796236977,"flavors":{"tiger":{"free":false},"aosp":{"free":false},"other":{"free":false},"normal":{"free":true}},"devices":{"04:7A:0B:FF:BB:DA":{"exp":"2026-12-07","name":""},"08:61:08:00:42:15":{"exp":"unlimited","name":"mahdi"}},"blocked":"04:7A:0B:FF:BB:DA"}
