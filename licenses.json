@@ -1,1 +1,1 @@
-{"v":1,"issued":1796236116,"flavors":{"tiger":{"free":false},"aosp":{"free":false},"other":{"free":false},"normal":{"free":true}},"devices":{"04:7A:0B:FF:BB:DA":{"exp":"2027-12-02","name":""},"08:61:08:00:42:15":{"exp":"2027-12-02","name":"GTCombo"}},"blocked":"04:7A:0B:FF:BB:DA"}
+{"v":1,"issued":1796236190,"flavors":{"tiger":{"free":false},"aosp":{"free":false},"other":{"free":false},"normal":{"free":true}},"devices":{"04:7A:0B:FF:BB:DA":{"exp":"2027-12-02","name":""}},"blocked":"04:7A:0B:FF:BB:DA"}
