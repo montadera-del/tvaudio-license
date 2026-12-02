@@ -1,1 +1,1 @@
-{"v":1,"issued":1796246598,"flavors":{"tiger":{"free":false},"aosp":{"free":false},"other":{"free":false},"normal":{"free":true}},"devices":{"0C:55:32:02:62:13":{"exp":"unlimited"},"04:7A:0B:FF:BB:DA":{"exp":"unlimited"},"08:61:08:00:42:15":{"exp":"unlimited"}},"blocked":[]}
+{"v":1,"issued":1796246960,"flavors":{"tiger":{"free":false},"aosp":{"free":false},"other":{"free":false},"normal":{"free":true}},"devices":{"0C:55:32:02:62:13":{"exp":"unlimited"},"04:7A:0B:FF:BB:DA":{"exp":"unlimited"},"08:61:08:00:42:15":{"exp":"off"}},"blocked":[]}
